@@ -1,0 +1,89 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  /* modern gradient background */
+  background: linear-gradient(135deg, #74ABE2, #5563DE);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+  color: #fff;
+  width: 340px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.players {
+  margin-bottom: 10px;
+}
+
+.players input {
+  width: 140px;
+  margin: 4px;
+  padding: 6px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+.controls {
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 6px 12px;
+  margin: 4px;
+  font-size: 0.9rem;
+  border: none;
+  background: #fff;
+  color: #333;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #eee;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  grid-template-rows: repeat(3, 90px);
+  gap: 5px;
+  justify-content: center;
+  margin: 10px auto;
+}
+
+.cell {
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.cell.taken {
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+#status {
+  margin-top: 10px;
+  font-size: 1rem;
+}
